@@ -13,7 +13,7 @@ import { ProductGridSkeleton } from "../components/ProductCardSkeleton";
 import { CategoryFilter } from "../components/CategoryFilter";
 import { ShopFilters } from "../components/ShopFilters";
 import { ErrorState } from "../components/ErrorState";
-import { ReviewsSection } from "../components/ReviewsSection";
+
 import { Seo } from "../components/Seo";
 
 const VALID_SORTS: ProductSort[] = [

@@ -808,7 +808,7 @@ export function useUploadProductImage() {
 export function useSetProductActive() {
   const queryClient = useQueryClient();
   return useMutation({
-    mutationFn: async ({ id, active, slug }: { id: string; active: boolean; slug: string }) => {
+    mutationFn: async ({ id, active }: { id: string; active: boolean; slug: string }) => {
       if (active) {
         await api.post(`/api/v1/products/${id}/reactivate`);
       } else {
