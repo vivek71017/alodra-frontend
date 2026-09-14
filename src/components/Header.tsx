@@ -10,6 +10,8 @@ import {
   ShieldCheck,
   Heart,
   MapPin,
+  Sun,
+  Moon,
   
 } from "lucide-react";
 
@@ -17,6 +19,7 @@ import { useCart } from "../hooks/useCart";
 import { useAuth } from "../hooks/useAuth";
 import { usePublicSettings } from "../hooks/usePublicSettings";
 import { useUi } from "../store/UiContext";
+import { useTheme } from "../store/ThemeContext";
 
 
 import { CategoryNav } from "./CategoryNav";
@@ -286,6 +289,8 @@ export function Header() {
 
   const { openCart } = useUi();
 
+  const { theme, toggleTheme } = useTheme();
+
   const navigate = useNavigate();
 
   const [query, setQuery] = useState("");
@@ -430,9 +435,51 @@ export function Header() {
           </form>
 
 
+
+
+          {/* Theme */}
+
+<button
+  type="button"
+  onClick={toggleTheme}
+  aria-label={
+    theme === "dark"
+      ? "Switch to light mode"
+      : "Switch to dark mode"
+  }
+  title={
+    theme === "dark"
+      ? "Light mode"
+      : "Dark mode"
+  }
+  className="
+    inline-flex
+    h-10
+    w-10
+    items-center
+    justify-center
+    rounded-full
+    border
+    border-line
+    bg-surface
+    text-ink
+    transition-colors
+    hover:bg-bg
+  "
+>
+  {theme === "dark" ? (
+    <Sun size={18} strokeWidth={1.8} />
+  ) : (
+    <Moon size={18} strokeWidth={1.8} />
+  )}
+</button>
+
+
           {/* Account */}
 
           <AccountMenu />
+
+          
 
           {/* Cart */}
 
