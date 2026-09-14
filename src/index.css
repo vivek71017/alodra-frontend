@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Light theme (default) */
+:root {
+  --color-bg: 237 238 230;
+  --color-surface: 248 247 241;
+  --color-ink: 28 32 26;
+  --color-muted: 110 114 102;
+  --color-moss: 87 97 74;
+  --color-clay: 162 112 90;
+  --color-line: 216 217 205;
+}
+
+/* Dark theme — bg/surface/ink invert for legibility; moss/clay brightened slightly so
+   the brand accent still reads clearly against a dark background instead of muddying. */
+.dark {
+  --color-bg: 20 22 15;
+  --color-surface: 29 32 24;
+  --color-ink: 237 238 230;
+  --color-muted: 154 156 142;
+  --color-moss: 124 138 104;
+  --color-clay: 192 136 104;
+  --color-line: 46 50 38;
+}
+
+body {
+  -webkit-font-smoothing: antialiased;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}

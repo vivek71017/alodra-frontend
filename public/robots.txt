@@ -1,0 +1,16 @@
+# This file is regenerated at build time by scripts/generate-sitemap.mjs (runs before
+# `vite build` in the "build" npm script), which rewrites the Sitemap: line below using
+# VITE_SITE_URL/SITE_URL so it never drifts from the real domain. If you're seeing this
+# comment in a deployed build, the generator didn't run — check the build logs.
+User-agent: *
+Allow: /
+Disallow: /account/
+Disallow: /checkout
+Disallow: /admin/
+Disallow: /login
+Disallow: /register
+Disallow: /verify-email
+Disallow: /forgot-password
+Disallow: /reset-password
+
+Sitemap: https://alodra.example.com/sitemap.xml
